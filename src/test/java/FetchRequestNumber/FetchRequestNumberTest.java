@@ -16,6 +16,7 @@ public class FetchRequestNumberTest {
     private IndividualRequestsPage individualRequestsPage;
     private EntityLoginPage entityLoginPage;
     private EntityLandingPage entityLandingPage;
+    private EntityRequestPage entityRequestPage;
     static String RequestNumber;
 
 
@@ -38,6 +39,7 @@ public class FetchRequestNumberTest {
         individualRequestsPage = new IndividualRequestsPage(browser);
         entityLoginPage = new EntityLoginPage(browser);
         entityLandingPage = new EntityLandingPage(browser);
+        entityRequestPage = new EntityRequestPage(browser);
     }
 
     @AfterMethod
@@ -62,5 +64,6 @@ public class FetchRequestNumberTest {
     public void testAssertRequestNumber() throws InterruptedException {
         entityLoginPage.LoginAsEntity("1999988879");
         entityLandingPage.navigateToDisabilityAssessmentRequestsPage();
+        Assert.assertEquals(entityRequestPage.SearchForFetchedRequestNumber(RequestNumber), RequestNumber);
     }
 }

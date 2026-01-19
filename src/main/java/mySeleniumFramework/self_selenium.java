@@ -49,6 +49,10 @@ public class self_selenium {
         this.wait = new WebDriverWait(browser, DEFAULT_TIMEOUT);
     }
 
+    public void maximizeWindow() {
+        getBrowser().manage().window().maximize();
+    }
+
     public void initializeBrowser(String URL) {
         getBrowser().manage().window().maximize();
         getBrowser().navigate().to(URL);

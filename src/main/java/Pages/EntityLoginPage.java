@@ -18,6 +18,7 @@ public class EntityLoginPage extends BasePage {
     }
 
     public void LoginAsEntity(String entityNationalID) throws InterruptedException {
+        mySel.maximizeWindow();
         mySel.navigateToURL("http://portal.entities.namaa.sumerge.com/login");
         EntityNationalIDFieldShadowRootList.add(EntityNationalIDFieldShadowRootHost);
         EntityNationalIDFieldShadowRootList.add(EntityNationalIDFieldShadowRoot);

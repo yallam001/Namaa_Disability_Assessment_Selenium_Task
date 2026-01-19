@@ -44,7 +44,7 @@ public class BasePage {
         this.jsExecutor = (JavascriptExecutor) driver;
         this.mySel = new self_selenium(driver);
     }
-
+    
 
     public WebElement waitForElementVisibleWithRetry(String cssSelector) throws InterruptedException {
 
