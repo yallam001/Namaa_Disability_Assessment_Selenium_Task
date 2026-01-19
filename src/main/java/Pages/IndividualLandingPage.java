@@ -6,15 +6,15 @@ import org.openqa.selenium.WebDriver;
 import java.time.Duration;
 
 public class IndividualLandingPage extends BasePage {
-    private final By LandingPageText = By.cssSelector("dga-text[variant=\"dga_header_xl_bold\"]");
+    private final By LandingPageText = By.cssSelector("app-page-heading-green dga-box dga-text");
 
     public IndividualLandingPage(WebDriver driver) {
         super(driver);
     }
 
     public boolean GetLandingPageText() {
-        mySel.implicitWait(Duration.ofSeconds(1000));
-        waitForVisibility(driver.findElement(LandingPageText));
+        mySel.implicitWait(Duration.ofSeconds(10));
+        //waitForVisibility(driver.findElement(LandingPageText));
         return mySel.getText(LandingPageText).contains("السجل");
     }
 

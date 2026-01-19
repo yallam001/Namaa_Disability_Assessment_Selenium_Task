@@ -3,7 +3,6 @@ package Pages;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
-import java.time.Duration;
 import java.util.ArrayList;
 
 public class EntityRequestPage extends IndividualRequestsPage {
@@ -19,7 +18,8 @@ public class EntityRequestPage extends IndividualRequestsPage {
     }
 
     public String SearchForFetchedRequestNumber(String RequestNumber) throws InterruptedException {
-        mySel.implicitWait(Duration.ofSeconds(1000));
+        //mySel.implicitWait(Duration.ofSeconds(1000));
+        mySel.refreshPage();
         SearchBarShadowRootList.add(SearchBarShadowRootHost);
         SearchBarShadowRootList.add(SearchBarShadowRoot);
         locateElementsInShadowRoot(SearchBarShadowRootHost, SearchBarShadowRoot).sendKeys(RequestNumber);

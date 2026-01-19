@@ -44,7 +44,6 @@ public class FetchRequestNumberTest {
 
     @AfterMethod
     public void tearDown() {
-        browser.quit();
     }
 
     @Test(alwaysRun = true)

@@ -8,7 +8,7 @@ import java.util.ArrayList;
 
 public class IndividualSocialRecordPage extends BasePage {
     private String baseURL = "http://portal.individual.namaa.sumerge.com/social-record/beneficiary-services";
-    private final By BeneficiaryServicesTitle = By.cssSelector("dga-text[variant=\"dga_header_xl_bold\"]");
+    private final By BeneficiaryServicesTitle = By.cssSelector("app-page-heading-green dga-box dga-text");
     private final By SocialRecordSubmitText = By.cssSelector("dga-text[variant=\"dga_caption_s_normal\"]");
     private final By NewRequestButton = By.cssSelector("app-landing-page-card[text=\"DISABILITY_ASSESSMENT_LANDING.SERVICE_CARD_TITLE\"] > dga-box.main-card");
     private final By DisabilityAssessmentTitle = By.cssSelector("div.hero__content > dga-text.hero__title");
